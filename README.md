@@ -107,10 +107,11 @@ com Kafka e Outbox, ledger de partidas dobradas e deploy multicloud com Terrafor
 
 ### Acadêmico
 
-**Rosa & Cia** · projeto final da SPTech, cliente real<br>
-Plataforma de e-commerce, gestão e analytics para uma floricultura com mais de 30 anos.
-Implementei o serviço de analytics com FastAPI e pipeline medalhão para KPIs de vendas
-e financeiros.
+**[Rosa & Cia](https://github.com/mateussroque/rosa-cia)** · projeto final da SPTech, cliente real<br>
+E-commerce, gestão e analytics para uma floricultura de São Paulo com mais de 30 anos,
+feito por um time de 6 pessoas (React, Spring Boot, FastAPI, RabbitMQ, AWS). Desenvolvi
+o front-end administrativo: PDV de balcão, agendamento de entrega e retirada com cálculo
+de frete, dashboard financeiro e gestão de clientes, em React com Atomic Design.
 
 *O código de projetos profissionais é privado. Os detalhes acima descrevem a
 arquitetura e as técnicas usadas.*
