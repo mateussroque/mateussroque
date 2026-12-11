@@ -1,19 +1,28 @@
 # Olá, eu sou o Mateus
 
-Trabalho com dados e inteligência artificial, construindo aplicações com LLMs
-de ponta a ponta: do modelo rodando localmente até a API, o banco e a interface.
-Hoje atuo como arquiteto de soluções e líder técnico, liderando o desenvolvimento
-de produtos e orientando a equipe nas práticas de engenharia.
+Sou **cientista de dados na Semantix**, onde trabalho com NLP, IA generativa e LLMs:
+pipelines de ingestão e tratamento de dados com OCR, embeddings e busca vetorial,
+aplicações com RAG e avaliação automatizada de respostas.
+
+Em paralelo, **lidero o desenvolvimento de um aplicativo** em uma startup, como
+arquiteto de soluções, organizando o trabalho da equipe e as práticas de engenharia.
+
+## Formação
+
+**São Paulo Tech School (SPTech)**: Tecnólogo em Análise e Desenvolvimento de
+Sistemas (2024 a 2026). Ensino baseado em projetos, com desafios práticos e
+projetos integradores desenvolvidos para clientes reais.
 
 ## No que eu trabalho
 
-- Aplicações com IA generativa e modelos locais (Ollama, Qwen)
-- Medição de qualidade, latência e custo de LLMs
-- Back-end e APIs com streaming, front-end em React
+- NLP e IA generativa: RAG, embeddings, busca vetorial e avaliação de LLMs
+- Processamento de documentos com OCR e extração estruturada de dados
+- Modelos locais (Ollama, Qwen) e medição de qualidade, latência e custo
+- APIs e back-end com streaming, front-end em React
 
 ## Stack
 
-Python · SQL · Rust · TypeScript · React · PostgreSQL · Docker · Ollama
+**Python** · SQL · Rust · TypeScript · React · PostgreSQL · Docker · Azure · AWS · GCP
 
 ## Projeto em destaque
 
