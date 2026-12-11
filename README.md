@@ -93,6 +93,13 @@ Arquitetura de microsserviços de um aplicativo de atendimento e gestão de caso
 atendimento via WhatsApp, chatbot com LLM e transferência para humano, fila de casos com
 priorização, OCR local e requisitos de LGPD.
 
+**MS WhatsApp API: integração multi-provider** · arquitetura e desenvolvimento de ponta a ponta<br>
+Microsserviço de integração com WhatsApp independente de provedor, com adapters para
+Meta Cloud API e Twilio. Backend em Rust (Axum, Tokio) com APIs REST, idempotência,
+retry, deduplicação de webhooks e processamento assíncrono com worker e padrão Outbox
+sobre PostgreSQL. Contratos OpenAPI, testes unitários, de integração e E2E, Docker e
+Terraform.
+
 **FinPlay** · arquiteto de soluções<br>
 Plataforma financeira com carteira digital e pagamentos (PIX, saque, transferências),
 partindo de especificações formais (OpenAPI, BPMN). Rust, React, PostgreSQL, eventos
